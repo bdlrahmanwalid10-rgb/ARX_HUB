@@ -1,0 +1,11 @@
+ARX HUB package information
+Package: arx-hub
+Version: 0.6.3
+Architecture: amd64
+Filename: arxhub.deb
+Size: 50615578 bytes
+SHA256: c173292b36e774f92a721b58d1114877672987c8fe19662a64796b0d1b0f9037
+
+This Debian package is included in this repository bundle.
+It is a binary installer package, not the complete editable source code.
+Verify the checksum before installation
